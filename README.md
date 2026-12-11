@@ -44,6 +44,8 @@ cp "$HOME/cargo-en-backup" "$PREFIX/bin/cargo"
 | 进度状态行（`Compiling`→`编译`、`Finished`→`已完成`、`Downloading`→`下载`、`Fresh`→`已是最新`、`Running`→`运行` 等 48 种标签） | 全中文 |
 | 构建完成摘要（`` `dev` 配置 [未优化]，目标用时 0.85s``） | 全中文 |
 | `cargo version --verbose` 标签（发行版 / 提交哈希 / 主机 / libgit2 / libcurl） | 全中文 |
+| 输出前缀（`warning:`→`警告：`、`note:`→`提示：`、`error:`→`错误：`，含中文冒号） | 全中文 |
+| `cargo new` / `cargo init` 告警与提示（非 ASCII 包名、项目类型、Cargo.toml 文档链接） | 全中文 |
 | CLI 层其它文案（≥8 字符字面量，459 条） | 全中文 |
 | 库层深层报错（`src/ops`、`src/sources` 内 `anyhow!`/`bail!` 长句） | 仍为英文 |
 
